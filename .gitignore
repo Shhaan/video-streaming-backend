@@ -1,0 +1,16 @@
+.env.auth
+.env.video
+FastApi/private.pem
+FastApi/public.pem
+FastApi/.env
+Django/.env
+Django/public.pem
+env/ 
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc 
+.idea
+Django/staticfiles
+venv
+React
